@@ -1,6 +1,6 @@
 {
   "zernio": {
     "type": "http",
-    "url": "https://mcp.zernio.com/mcp"
+    "url": "https://mcp.zernio.com/v2/mcp"
   }
 }
