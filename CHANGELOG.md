@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 (2026-12-07)
+
+### Changes
+
+- MCP server: `https://mcp.zernio.com/v2/mcp` (Zernio API v2). `https://mcp.zernio.com/mcp` still serves v1 and becomes v2 on March 7, 2027
+- Skill `fix-conversion-tracking`: names API v2 operations and routes; the proxy check stays on v1 until it has a v2 operation
+
 ## 0.3.0 (2026-11-22)
 
 ### Features
